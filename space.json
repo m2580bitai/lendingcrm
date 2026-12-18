@@ -1,0 +1,8 @@
+{
+  "description": "A lending CRM for managing loan leads, applications, disbursals and collections.",
+  "entry": "client/dist/index.html",
+  "name": "Lending CRM",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "lending-crm"
+}
