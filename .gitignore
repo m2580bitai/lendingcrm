@@ -1,0 +1,14 @@
+node_modules/
+app.db
+app.db-shm
+app.db-wal
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+client/dist/
+client/dist-cvm/
+server/dist/
+static/.build-tmp/
+*.tsbuildinfo*
+.bun-cache/

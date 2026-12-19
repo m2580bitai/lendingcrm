@@ -1,0 +1,21 @@
+{
+  "name": "lending-crm-static",
+  "private": true,
+  "type": "module",
+  "description": "Standalone (no-server) Lending CRM: builds the single self-contained ../index.html",
+  "scripts": {
+    "build": "bun ./build.mjs",
+    "typecheck": "bun x tsc --noEmit --jsx react-jsx --module esnext --moduleResolution bundler --target es2022 --skipLibCheck src/main.tsx"
+  },
+  "dependencies": {
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "bun-plugin-tailwind": "0.0.15",
+    "tailwindcss": "4.1.13",
+    "typescript": "5.6.3"
+  }
+}
